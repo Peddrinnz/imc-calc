@@ -1,0 +1,17 @@
+footer {
+    background: #01041f;
+    color: #e1d5fa;
+    text-align: center;
+    padding: 24px 0 16px 0;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    box-shadow: 0 -2px 16px rgba(0,0,0,0.10);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin-top: 32px;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+}
